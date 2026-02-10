@@ -1,0 +1,229 @@
+/* ================================
+   Root variables
+================================ */
+
+:root {
+  --red: #b32017;
+  --red-soft: #f6eaea;
+  --white: #ffffff;
+  --black: #111111;
+  --gray-100: #f7f7f7;
+  --gray-300: #dddddd;
+}
+
+/* ================================
+   Base reset
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--white);
+  color: var(--black);
+}
+
+body {
+  font-family: "Noto Serif ExtraCondensed", serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ================================
+   Typography
+================================ */
+
+/* Page titles (La Primera, black) */
+h1 {
+  font-family: "La Primera", serif;
+  font-weight: 400;
+  font-size: 41.6px;
+  line-height: 1.05;
+  margin: 0;
+  color: var(--black);
+  text-transform: lowercase;
+}
+
+/* Section subheads (La Primera, red) */
+h2 {
+  font-family: "La Primera", serif;
+  font-style: normal;
+  font-weight: 400;
+  color: var(--red);
+  text-transform: lowercase;
+  letter-spacing: 0.08em;
+  font-size: 35px;
+  line-height: 1.05;
+  margin: 0;
+}
+
+/* Smaller red subheads if used */
+h3 {
+  font-family: "La Primera", serif;
+  font-style: normal;
+  font-weight: 400;
+  color: var(--red);
+  text-transform: lowercase;
+  letter-spacing: 0.08em;
+  font-size: 28px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Prompt/questions text (editorial, bold, Noto Serif ExtraCondensed) */
+.rr-prompt {
+  font-family: "Noto Serif ExtraCondensed", serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--black);
+  text-align: center;
+}
+
+/* Make checkbox list items NOT bold (just normal reading weight) */
+.rr-checklist-item {
+  font-family: "Noto Serif ExtraCondensed", serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.25;
+  color: var(--black);
+}
+
+/* ================================
+   Buttons
+================================ */
+
+.rr-button {
+  appearance: none;
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1.2rem;
+  background: var(--red);
+  color: white;
+  font-family: "La Primera", serif;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+  text-transform: lowercase;
+}
+
+.rr-button:hover {
+  opacity: 0.9;
+}
+
+.rr-button--ghost {
+  background: transparent;
+  color: var(--red);
+}
+
+/* Option buttons (goal/visibility/constraints) */
+.rr-choice {
+  width: 100%;
+  max-width: 520px;
+  min-width: 200px;
+  text-transform: lowercase;
+}
+
+/* ================================
+   Form fields
+================================ */
+
+.rr-field {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  min-width: 200px; /* ✅ key requirement */
+  padding: 0.75rem 0.85rem;
+  border-radius: 14px;
+  border: none;
+  background: var(--red);
+  color: white;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-size: 0.5rem; /* 6–8px feel depending on device scaling */
+  line-height: 1.4;
+}
+
+.rr-field::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.rr-field--textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.rr-field--select {
+  appearance: none;
+}
+
+/* ================================
+   Checkbox (group profile)
+================================ */
+
+.rr-checkbox {
+  accent-color: var(--red);
+}
+
+/* ================================
+   Pills / tags
+================================ */
+
+.rr-pill {
+  display: inline-block;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: var(--red);
+  color: white;
+  font-family: "La Primera", serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: lowercase;
+}
+
+/* ================================
+   Room vibe container (results)
+================================ */
+
+.rr-room-box {
+  width: 100%;
+  max-width: 640px;
+  padding: 2rem 1.5rem;
+  background: var(--gray-100);
+  border: 1px solid var(--red);
+  border-radius: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  align-items: center;
+  text-align: center;
+}
+
+/* ================================
+   Utility
+================================ */
+
+.text-center {
+  text-align: center;
+}
+
+.mt-sm {
+  margin-top: 0.75rem;
+}
+
+.mt-md {
+  margin-top: 1.5rem;
+}
+
+.mt-lg {
+  margin-top: 2.5rem;
+}
